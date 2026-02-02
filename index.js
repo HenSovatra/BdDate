@@ -16,5 +16,7 @@ $(document).ready(function () {
     $("#event-three").on("click", function () {
         $("#dialog-three").modal("show");
     });
-
+    $(document).one("click touchstart", function () {
+        audio.play();
+    });
 });
