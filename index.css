@@ -1,0 +1,201 @@
+@font-face {
+    font-family: "Fredoka";
+    src: url("Fredoka-VariableFont_wdth\,wght.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Fredoka", -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif;
+    user-select: none;
+}
+.app{
+    padding-top: 10vh;
+    padding-bottom: 100px;
+}
+/* Fixed background */
+.bg-layer {
+    position: fixed;
+    inset: 0;
+    background-color:#7aaae9;
+    z-index: -2;
+}
+
+/* Liquid glass */
+.glass {
+    padding: 21px 32px;
+    border-radius: 20px;
+
+    background: linear-gradient(135deg,
+            rgba(255, 255, 255, 0.35),
+            rgba(255, 255, 255, 0.08));
+
+    backdrop-filter: blur(22px) saturate(180%);
+    -webkit-backdrop-filter: blur(22px) saturate(180%);
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+    box-shadow:
+        0 25px 50px rgba(0, 0, 0, 0.15),
+        inset 0 1px 1px rgba(255, 255, 255, 0.15);
+
+    text-align: center;
+    color: white;
+}
+
+.glass .title {
+    font-size: 28px;
+    font-weight: 400;
+}
+
+.glass p {
+    margin-top: 8px;
+    margin-bottom: 0px;
+    font-size: 20px;
+    opacity: 0.85;
+    font-weight: 200;
+}
+
+.event-card {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+
+    margin: 0 auto;
+    width: auto;
+    /* auto size */
+    max-width: none;
+    /* remove limit */
+
+}
+
+/* Event row layout */
+.event-row {
+    display: flex;
+    gap: 18px;
+    align-items: stretch;
+    max-width: 90%;
+    margin: 0 auto 22px;
+    justify-content: center;    
+}
+
+/* Time column */
+.event-time {
+    min-width: 90px;
+    text-align: right;
+    padding-top: 10px;
+
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 14px;
+    line-height: 1.2;
+}
+
+.event-time span {
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.event-time small {
+    display: block;
+    opacity: 0.8;
+    font-size: 14px;
+}
+
+/* Event card (inherits .glass) */
+.event-card-row {
+    flex: 1;
+    text-align: left;
+    /* override glass center */
+    align-items: flex-start;
+    max-width: 300px;
+    position: relative;
+}
+
+.main-title{
+    color: white;
+    text-align: center;
+}
+.main-title .title{
+    font-size: 36px;
+}
+.main-title p{
+    font-size: 24px;
+    margin-bottom: 0px;
+}
+.event-card-row h1{
+    font-size: 22px;
+    font-weight: 800;
+}
+.event-card-row p{
+    font-size: 18px;
+}
+.bi-hearts-right{
+    color :#ff5757;
+    font-size: 40px;
+    position: absolute;
+    top:-20px;
+    right: -10px;
+    transform: rotate(15deg);
+}
+.bi-hearts-left{
+    color :#ff5757;
+    font-size: 40px;
+    position: absolute;
+    top:-20px;
+    left: -10px;
+    transform: rotate(-15deg);
+}
+
+.cute-card {
+    border-radius: 18px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.cute-modal .modal-dialog {
+    transform: scale(0.6);
+    transition: transform 0.3s ease-out;
+}
+
+.cute-modal.show .modal-dialog {
+    transform: scale(1);
+}
+
+@keyframes bounce {
+    0% { transform: scale(0.6); }
+    70% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.cute-modal.show .modal-dialog {
+    animation: bounce 0.35s ease;
+}
+
+.btn-cute {
+    background: #7aaae9;
+    color: white;
+    border-radius: 999px;
+    padding: 6px 20px;
+}
+.btn-cute:hover{
+    background: #ffffff;
+    color: #7aaae9;
+}
+.cute-modal.show .modal-dialog {
+    animation: bounce 0.35s ease, shake 0.3s ease;
+}
+
+@keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-4px); }
+    50% { transform: translateX(4px); }
+    75% { transform: translateX(-4px); }
+}
+
+.img-item{
+    height: 200px;
+    border-radius: 10px;
+}

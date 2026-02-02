@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>iOS 26 Liquid Glass</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+
+    <!-- Fixed background -->
+    <div class="bg-layer"></div>
+    <audio id="bgMusic" src="IMG_2976.mp3" autoplay loop></audio>
+
+    <div class="modal fade cute-modal" id="dialog-one" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content cute-card glass">
+                <div class="modal-body text-center">
+                    <h5><br><strong>KamKai Cafe and Eatery</strong></h5>
+                    <p class="mt-3">We will go there around 8:30 AM and we will have breakfast and coffee there</p>
+                    <div class="row mt-3">
+                        <div class="col-6">
+                            <img class="img-item" src="kamkai-1.jpg" />
+                        </div>
+                        <div class="col-6">
+                            <img class="img-item" src="kamkai-2.jpg" />
+                        </div>
+                    </div>
+                    <p class="mt-3">After breakfast we will doing some activity together</p>
+                    <div class="row mt-3">
+                        <div class="col-6">
+                            <img class="img-item" style="height: 155px;" src="activity-1.jpg" />
+                        </div>
+                        <div class="col-6">
+                            <img class="img-item" style="height: 155px;" src="activity-2.jpg" />
+                        </div>
+                    </div>
+
+                    <button class="btn btn-cute mt-3" data-dismiss="modal">
+                        Okay 💕
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="modal fade cute-modal" id="dialog-two" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content cute-card glass">
+                <div class="modal-body text-center">
+                    <h5><br><strong>Roast Daily (By Tea Kvai)</strong></h5>
+                    <p class="mt-3">We will go there around 11:30 AM and we will have lunch there</p>
+                    <div class="row mt-3">
+                        <div class="col-6">
+                            <img class="img-item" style="height: 95px;" src="duck-1.PNG" />
+                        </div>
+                        <div class="col-6">
+                            <img class="img-item" style="height: 95px;" src="duck-2.PNG" />
+                        </div>
+                    </div>
+                    <button class="btn btn-cute mt-3" data-dismiss="modal">
+                        Okay 💕
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade cute-modal" id="dialog-three" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content cute-card glass">
+                <div class="modal-body text-center">
+                    <h5><br><strong>Han kham</strong></h5>
+                    <p class="mt-3">We will go there around 3:30 PM and we will have dinner there</p>
+                    <div class="row mt-3">
+                        <div class="col-6">
+                            <img class="img-item" src="korean-1.PNG" />
+                        </div>
+                        <div class="col-6">
+                            <img class="img-item" src="korean-2.PNG" />
+                        </div>
+                    </div>
+                    <button class="btn btn-cute mt-3" data-dismiss="modal">
+                        Okay 💕
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- App container (does NOT move) -->
+    <div class="app">
+        <!-- Scrollable content -->
+        <div class="scroll-content">
+            <div class="d-flex justify-content-center">
+                <div class="main-title" data-aos="fade-up" data-aos-duration="1000">
+                    <p class="title fw-bold">Birthday Date</p>
+                    <p>7 February 2026</p>
+                </div>
+            </div>
+            <div class="d-flex justify-content-center mt-3" data-aos="fade-up" data-aos-duration="1000">
+                <img src="tkthao219-bubududu.gif" />
+            </div>
+
+            <div class="event-row mt-5" data-aos="fade-left" data-aos-duration="500" data-aos-delay="250">
+
+                <div class="event-time">
+                    <span>8:30 AM</span>
+                    <small>– 11:00 AM</small>
+                </div>
+
+                <div id="event-one" class="glass event-card-row">
+                    <i class="bi bi-hearts bi-hearts-right"></i>
+                    <div class="">
+                        <h1>Coffee date at KamKai Cafe and Eatery</h1>
+                        <div class="d-flex">
+                            <img style="width: 35px;" src="coffee-svgrepo-com.svg" />
+                            <div style="width: 10px;"></div>
+                            <img style="width: 35px;" src="bread-svgrepo-com.svg" />
+                        </div>
+                    </div>
+                    <p>Click for more details</p>
+                </div>
+
+            </div>
+
+            <div class="event-row mt-5" data-aos="fade-right" data-aos-duration="500" data-aos-delay="500">
+
+                <div id="event-two" class="glass event-card-row">
+                    <i class="bi bi-hearts bi-hearts-left"></i>
+                    <div class="d-flex align-items-end">
+                        <h1>Roast Daily (By Tea Kvai)</h1>
+                        <div style="width: 10px;"></div>
+                        <img style="width: 35px;" src="rice-svgrepo-com.svg" />
+                        <div style="width: 10px;"></div>
+                        <img style="width: 35px;" src="chicken-leg-svgrepo-com.svg" />
+                    </div>
+                    <p>Click for more details</p>
+                </div>
+
+                <div class="event-time">
+                    <span>11:30 AM</span>
+                    <small>– 12:30 PM</small>
+                </div>
+
+            </div>
+
+            <div class="event-row mt-5" data-aos="fade-right" data-aos-duration="500" data-aos-delay="250">
+
+                <div class="event-time">
+                    <span>1:00 PM</span>
+                    <small>– 3:00 PM</small>
+                </div>
+
+                <div class="glass event-card-row">
+                    <i class="bi bi-hearts bi-hearts-right"></i>
+                    <div class="d-flex align-items-end">
+                        <h1>You Study</h1>
+                        <div style="width: 10px;"></div>
+                        <img style="width: 35px;" src="cry-svgrepo-com.svg" />
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="event-row mt-5" data-aos="fade-left" data-aos-duration="500" data-aos-delay="250">
+
+
+                <div class="glass event-card-row" id="event-three">
+                    <i class="bi bi-hearts bi-hearts-left"></i>
+                    <div>
+                        <h1>Han kham</h1>
+                        <div class="d-flex">
+                            <img style="width: 35px;" src="barbeque-bbq-fast-svgrepo-com.svg" />
+                            <div style="width: 10px;"></div>
+                            <img style="width: 35px;" src="protein-meat-svgrepo-com.svg" />
+                        </div>
+                    </div>
+                    <p>Click for more details</p>
+                </div>
+
+                <div class="event-time">
+                    <span>3:30 PM</span>
+                    <small>– 4:30 PM</small>
+                </div>
+
+
+            </div>
+
+        </div>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js"></script>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="index.js"></script>
+
+</body>
+
+</html>
